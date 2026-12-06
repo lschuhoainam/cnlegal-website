@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cnlegal.vn/sitemap.xml
